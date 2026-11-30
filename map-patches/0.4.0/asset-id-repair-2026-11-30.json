@@ -1,0 +1,22 @@
+{
+  "patch_id": "shahrak-map-asset-id-repair-0.4.0-2026-11-30",
+  "source_file": "ShahrakKerman_0.4.0_Map.shproject",
+  "scope": "scenes[0].tilemap[*].assetId only",
+  "mappings": [
+    {
+      "from": "asset_asphalt_detail",
+      "to": "port_texture_2",
+      "catalog_asset_name": "asphalt_detail.png",
+      "expected_tile_count": 16542
+    },
+    {
+      "from": "asset_sidewalk_detail",
+      "to": "port_texture_3",
+      "catalog_asset_name": "sidewalk_detail.png",
+      "expected_tile_count": 24717
+    }
+  ],
+  "status": "candidate; static integrity verified, runtime renderer not verified",
+  "does_not_add_geometry": true,
+  "does_not_contain_osm_data": true
+}
